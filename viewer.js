@@ -109,7 +109,7 @@ function selectCountry(col){
   selC=col;gMap.selectAll('path.c').classed('sel',f=>f.col===col);gMap.selectAll('path.sel').raise();
   $('dtitle').textContent=col.name;
   const list=coinsOf(col.id);
-  $('dlist').innerHTML=list.length?list.map(c=>{const s=Math.round(40+c.d/30*44);return `<button class="coin" data-id="${c.id}"><span class="pic"><img src="${c.thA}" alt="" width="${s}" height="${s}" loading="lazy"></span><span><b>${esc(c.name)}</b><span>${c.year} · ${esc(c.metal)}</span></span></button>`}).join('')
+  $('dlist').innerHTML=list.length?list.map(c=>{const s=64;return `<button class="coin" data-id="${c.id}"><span class="pic"><img src="${c.thA}" alt="" width="${s}" height="${s}" loading="lazy"></span><span><b>${esc(c.name)}</b><span>${c.year} · ${esc(c.metal)}</span></span></button>`}).join('')
     :'<p class="empty">Skeny mincí z této země máme, ale zatím nejsou zpracované pro 3D prohlížení.</p>';
   const d=$('drawer');d.classList.add('on');d.setAttribute('aria-hidden','false');
   $('quick').value=col.id;
