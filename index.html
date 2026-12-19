@@ -1,0 +1,132 @@
+<!DOCTYPE html>
+<html lang="cs">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Mince podle zemí</title>
+<meta name="claude:search" content="Interaktivní mapa světa se sbírkou naskenovaných historických mincí z cest Hanzelky a Zikmunda. Po kliknutí na stát se otevře seznam jeho mincí a každou lze prohlédnout ve 3D vedle dnešní české dvacetikoruny ve stejném měřítku. Černá hlavička, bílý obsah, zelené akcenty, písmo Montserrat a Open Sans.">
+<script src="https://cdn.jsdelivr.net/npm/d3@7.9.0/dist/d3.min.js"></script>
+<script src="https://cdn.jsdelivr.net/npm/topojson-client@3.1.0/dist/topojson-client.min.js"></script>
+<link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/@fontsource/montserrat@5/latin-ext-600.css">
+<link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/@fontsource/montserrat@5/latin-ext-700.css">
+<link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/@fontsource/montserrat@5/latin-600.css">
+<link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/@fontsource/montserrat@5/latin-700.css">
+<link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/@fontsource/open-sans@5/latin-ext-400.css">
+<link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/@fontsource/open-sans@5/latin-400.css">
+<style>
+:root{--g:#014911;--g2:#0a6a22;--m:"Montserrat",Arial,sans-serif}
+*{box-sizing:border-box}
+html,body{height:100%}
+body{margin:0;background:#fff;color:#666;font:16px/1.6 "Open Sans",Arial,sans-serif;display:flex;flex-direction:column;overflow-x:clip}
+h1,h2{font-family:var(--m);font-weight:700;margin:0;line-height:1.2}
+button,select{font:inherit;cursor:pointer}
+a{color:var(--g)}
+:focus-visible{outline:2px solid var(--g2);outline-offset:2px}
+
+.hdr{position:relative;z-index:4;background:#000;color:#fff;height:60px;display:flex;align-items:center;justify-content:space-between;gap:16px;padding:0 20px;box-shadow:0 2px 5px rgba(0,0,0,.1)}
+.hdr h1{font-size:22px;color:#fff;padding-left:10px;border-left:4px solid var(--g2)}
+.hdr select{background:#000;color:#fff;border:0;border-bottom:2px solid var(--g2);font:700 13px var(--m);text-transform:uppercase;padding:6px 4px;max-width:46vw}
+
+.tabs{position:absolute;top:0;left:0;right:0;z-index:3;display:flex;flex-wrap:wrap;justify-content:center;gap:4px;padding:0 10px;pointer-events:none}
+.tabs button{pointer-events:auto;border:0;background:#000;color:#fff;font:600 12px var(--m);padding:8px 12px;border-radius:0 0 10px 10px;box-shadow:0 4px 6px rgba(0,0,0,.15)}
+.tabs button:hover,.tabs button[aria-pressed=true]{background:var(--g)}
+
+.mapwrap{position:relative;flex:1;min-height:420px;overflow:hidden}
+#map{display:block;width:100%;height:100%;touch-action:none;cursor:grab}
+#map:active{cursor:grabbing}
+#map path.c{fill:#e6e6e6;stroke:#fff;stroke-width:.6px;vector-effect:non-scaling-stroke}
+#map path.c.a{fill:var(--g);cursor:pointer}
+#map path.c.a:hover,#map path.c.sel{fill:var(--g2)}
+#map .grat{fill:none;stroke:#0000000a;stroke-width:.5px;vector-effect:non-scaling-stroke}
+#map text{font:11px "Open Sans",sans-serif;fill:#999;text-anchor:middle;dominant-baseline:middle;pointer-events:none;paint-order:stroke;stroke:#ffffffd0;stroke-width:3px}
+#map text.a{font:700 13px var(--m);fill:#000;stroke:#fff}
+.zoom{position:absolute;left:14px;bottom:14px;display:flex;flex-direction:column;gap:2px}
+.zoom button{width:40px;height:40px;border:0;background:#000;color:#fff;font-size:18px}
+.zoom button:hover{background:var(--g)}
+
+.drawer{position:absolute;top:0;right:0;bottom:0;width:min(360px,100%);background:#fff;box-shadow:-2px 0 12px rgba(0,0,0,.18);transform:translateX(105%);transition:transform .2s ease-out;display:flex;flex-direction:column;z-index:3}
+.drawer.on{transform:none}
+.drawer .hd{padding:22px 20px 14px;display:flex;gap:12px;align-items:start;justify-content:space-between;border-bottom:3px solid var(--g)}
+.drawer h2{font-size:22px;color:#111;text-transform:uppercase;letter-spacing:1px}
+.drawer .sub{margin:2px 0 0;font-size:14px}
+.drawer .x{width:40px;height:40px;flex:none;border:0;background:#000;color:#fff;font-size:18px}
+.drawer .x:hover{background:var(--g)}
+.drawer .list{overflow:auto;display:flex;flex-direction:column}
+.coin{display:grid;grid-template-columns:76px 1fr;gap:12px;align-items:center;text-align:left;background:#fff;border:0;border-bottom:1px solid #eee;border-left:4px solid transparent;padding:8px 16px;color:#666}
+.coin:hover{border-left-color:var(--g);background:#f6f6f6}
+.coin .pic{width:76px;height:76px;display:grid;place-items:center}
+.coin img{border-radius:50%}
+.coin b{display:block;font:700 17px var(--m);color:#111}
+.coin span{font-size:14px}
+
+footer{background:#000;color:#eee;font-size:13px;padding:14px 20px}
+footer p{margin:0 0 4px;max-width:110ch}
+footer a{color:#fff}
+
+.viewer{position:fixed;inset:0;z-index:10;background:#fff;display:flex;flex-direction:column;visibility:hidden}
+.viewer.on{visibility:visible}
+.vhead{position:relative;z-index:4;background:#000;color:#fff;display:flex;flex-wrap:wrap;align-items:center;gap:10px 28px;padding:10px 20px;min-height:60px;box-shadow:0 2px 5px rgba(0,0,0,.1)}
+.back{border:0;background:transparent;color:#fff;font:700 13px var(--m);text-transform:uppercase;padding:8px 0}
+.back:hover{color:#7fd08f}
+.vt h2{font-size:22px;color:#fff;padding-left:10px;border-left:4px solid var(--g2)}
+.vt p{margin:0;padding-left:14px;font-size:13px;color:#aaa}
+.facts{display:flex;flex-wrap:wrap;gap:4px 24px;margin:0 0 0 auto}
+.facts dt{font:600 10px var(--m);text-transform:uppercase;letter-spacing:1px;color:#999}
+.facts dd{margin:0;font-size:14px;color:#fff}
+.facts a{color:#fff}
+.stage{position:relative;flex:1;overflow:hidden}
+.stage canvas{display:block;width:100%;height:100%;touch-action:none}
+.load{position:absolute;inset:0;display:grid;place-items:center}
+
+@media(max-width:700px){
+  .hdr h1{font-size:17px}
+  .drawer{top:auto;height:62%;width:100%;transform:translateY(105%)}
+  .facts{margin:0}
+}
+@media (prefers-reduced-motion:reduce){*{transition:none!important}}
+</style>
+</head>
+<body>
+
+<header class="hdr">
+  <h1>Mince podle zemí</h1>
+  <select id="quick" aria-label="Vybrat zemi"></select>
+</header>
+
+<section class="mapwrap" id="mapwrap" aria-label="Mapa světa">
+  <svg id="map" role="img" aria-label="Mapa světa se státy, pro které máme mince"></svg>
+  <div class="zoom"><button id="zin" aria-label="Přiblížit">+</button><button id="zout" aria-label="Oddálit">−</button><button id="zall" aria-label="Celý svět" style="font-size:14px">⤢</button></div>
+  <aside class="drawer" id="drawer" aria-labelledby="dtitle" aria-hidden="true">
+    <div class="hd"><div><h2 id="dtitle"></h2></div><button class="x" id="dclose" aria-label="Zavřít seznam">✕</button></div>
+    <div class="list" id="dlist"></div>
+  </aside>
+</section>
+
+<footer>
+  <p id="srcnote">20 Kč podle <a href="https://www.cnb.cz/cs/bankovky-a-mince/mince/20-kc/index.html">ČNB</a>, fotografie Ilya Rudomilov, <a href="https://commons.wikimedia.org/wiki/File:Coin-20-Kc-obverse.jpg">líc</a> a <a href="https://commons.wikimedia.org/wiki/File:Coin-20-Kc-reverse.jpg">rub</a>, Wikimedia Commons, <a href="https://creativecommons.org/licenses/by-sa/3.0/deed.cs">CC BY-SA 3.0</a>. Mapa: historické hranice (Afrika a Amerika 1950, Asie a Oceánie 1964, Evropa doplněna podle stavu 1950–1964).</p>
+</footer>
+
+<div class="viewer" id="viewer" role="dialog" aria-modal="true" aria-labelledby="vtitle">
+  <header class="vhead">
+    <button class="back" id="close">← Zpět na mapu</button>
+    <div class="vt"><h2 id="vtitle"></h2><p id="vsub"></p></div>
+    <dl class="facts" id="vdl"></dl>
+  </header>
+  <div class="stage" id="stage">
+    <div class="tabs">
+      <button id="bFlip">Otočit</button>
+      <button id="bEdge">Hrana</button>
+      <button id="bSpin" aria-pressed="false">Auto-rotace</button>
+      <button id="bRef" aria-pressed="true">20 Kč</button>
+      <button id="bReset">Výchozí pohled</button>
+    </div>
+    <div class="load" id="load">Načítám 3D…</div>
+  </div>
+</div>
+
+<script type="importmap">
+{"imports":{"three":"https://cdn.jsdelivr.net/npm/three@0.160.0/build/three.module.js","three/addons/":"https://cdn.jsdelivr.net/npm/three@0.160.0/examples/jsm/"}}
+</script>
+<script type="module" src="viewer.js"></script>
+</body>
+</html>
