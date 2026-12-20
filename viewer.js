@@ -69,6 +69,8 @@ function drawMap(){
   svg.attr('viewBox',`0 0 ${w} ${h}`);
   proj=d3.geoNaturalEarth1().fitExtent([[10,60],[w-10,h-10]],{type:'FeatureCollection',features:feats});
   path=d3.geoPath(proj);
+  const [[bx0,by0],[bx1,by1]]=path.bounds({type:'Sphere'});
+  zoom.extent([[0,0],[w,h]]).translateExtent([[bx0-w*.3,by0-h*.15],[bx1+w*.3,by1+h*.15]]);
   gMap.selectAll('*').remove();
   gMap.append('path').attr('class','grat').attr('d',path(d3.geoGraticule10()));
   gMap.selectAll('path.c').data(feats).join('path')
