@@ -1,0 +1,8 @@
+opencv-python-headless
+numpy
+Pillow
+# jen pro mapu (tools/borders):
+geopandas
+pyogrio
+shapely
+pyproj

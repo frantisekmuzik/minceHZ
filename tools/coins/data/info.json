@@ -1,0 +1,1244 @@
+{
+"argentina__argentina10centavos": {
+"country": "argentina",
+"file": "argentina10centavos.pdf",
+"dpi": 803.0,
+"size": [
+1171,
+1157
+]
+},
+"argentina__argentina10centavos-z": {
+"country": "argentina",
+"file": "argentina10centavos.z.pdf",
+"dpi": 803.0,
+"size": [
+1171,
+1157
+]
+},
+"argentina__argentina20centavos": {
+"country": "argentina",
+"file": "argentina20centavos.pdf",
+"dpi": 803.0,
+"size": [
+1171,
+1157
+]
+},
+"argentina__argentina20centavos-z": {
+"country": "argentina",
+"file": "argentina20centavos.z.pdf",
+"dpi": 803.0,
+"size": [
+1171,
+1157
+]
+},
+"argentina__argentina5centavos": {
+"country": "argentina",
+"file": "argentina5centavos.pdf",
+"dpi": 803.0,
+"size": [
+1171,
+1157
+]
+},
+"argentina__argentina5centavos-z": {
+"country": "argentina",
+"file": "argentina5centavos.z.pdf",
+"dpi": 803.0,
+"size": [
+1171,
+1157
+]
+},
+"australie__australie1": {
+"country": "australie",
+"file": "australie1.tif",
+"dpi": 800.0,
+"size": [
+1158,
+1182
+]
+},
+"australie__australie10": {
+"country": "australie",
+"file": "australie10.tif",
+"dpi": 800.0,
+"size": [
+1158,
+1182
+]
+},
+"australie__australie10z": {
+"country": "australie",
+"file": "australie10z.tif",
+"dpi": 800.0,
+"size": [
+1158,
+1182
+]
+},
+"australie__australie1dolar-z": {
+"country": "australie",
+"file": "australie1dolar.z.tif",
+"dpi": 800.0,
+"size": [
+1158,
+1182
+]
+},
+"australie__australie1dolarz": {
+"country": "australie",
+"file": "australie1dolarz.tif",
+"dpi": 800.0,
+"size": [
+1158,
+1182
+]
+},
+"australie__australie1z": {
+"country": "australie",
+"file": "australie1z.tif",
+"dpi": 800.0,
+"size": [
+1120,
+1182
+]
+},
+"australie__australie2": {
+"country": "australie",
+"file": "australie2.tif",
+"dpi": 800.0,
+"size": [
+1158,
+1182
+]
+},
+"australie__australie20": {
+"country": "australie",
+"file": "australie20.tif",
+"dpi": 800.0,
+"size": [
+1158,
+1182
+]
+},
+"australie__australie20-z": {
+"country": "australie",
+"file": "australie20.z.tif",
+"dpi": 800.0,
+"size": [
+1158,
+1182
+]
+},
+"australie__australie2dolars": {
+"country": "australie",
+"file": "australie2dolars.tif",
+"dpi": 800.0,
+"size": [
+1158,
+1182
+]
+},
+"australie__australie2dolars-z": {
+"country": "australie",
+"file": "australie2dolars.z.tif",
+"dpi": 800.0,
+"size": [
+1158,
+1182
+]
+},
+"australie__australie2z": {
+"country": "australie",
+"file": "australie2z.tif",
+"dpi": 800.0,
+"size": [
+1158,
+1182
+]
+},
+"belgicke-kongo__b-kongo1frank1944": {
+"country": "belgické kongo",
+"file": "b.kongo1frank1944.tif",
+"dpi": 800.0,
+"size": [
+1158,
+1182
+]
+},
+"belgicke-kongo__b-kongo1frank1944-z": {
+"country": "belgické kongo",
+"file": "b.kongo1frank1944.z.tif",
+"dpi": 800.0,
+"size": [
+1158,
+1182
+]
+},
+"belgicke-kongo__b-kongo2frank1943": {
+"country": "belgické kongo",
+"file": "b.kongo2frank1943.pdf",
+"dpi": 800.0,
+"size": [
+1045,
+1144
+]
+},
+"belgicke-kongo__b-kongo2frank1943z": {
+"country": "belgické kongo",
+"file": "b.kongo2frank1943z.pdf",
+"dpi": 800.0,
+"size": [
+1045,
+1144
+]
+},
+"belgicke-kongo__b-kongo2frank1947": {
+"country": "belgické kongo",
+"file": "b.kongo2frank1947.tif",
+"dpi": 800.0,
+"size": [
+1158,
+1182
+]
+},
+"belgicke-kongo__b-kongo2frank1947z": {
+"country": "belgické kongo",
+"file": "b.kongo2frank1947z.tif.tif",
+"dpi": 800.0,
+"size": [
+1158,
+1182
+]
+},
+"belgicke-kongo__b-kongo50cent": {
+"country": "belgické kongo",
+"file": "b.kongo50cent.pdf",
+"dpi": 800.0,
+"size": [
+1045,
+1144
+]
+},
+"belgicke-kongo__b-kongo50cent-z": {
+"country": "belgické kongo",
+"file": "b.kongo50cent.z.pdf",
+"dpi": 800.0,
+"size": [
+1045,
+1144
+]
+},
+"bolivie__bolivie20cent1": {
+"country": "bolivie",
+"file": "bolivie20cent1.tif",
+"dpi": 800.0,
+"size": [
+1120,
+1182
+]
+},
+"bolivie__bolivie20cent1z": {
+"country": "bolivie",
+"file": "bolivie20cent1z.tif",
+"dpi": 800.0,
+"size": [
+1120,
+1182
+]
+},
+"bolivie__bolivie20cent2": {
+"country": "bolivie",
+"file": "bolivie20cent2.tif",
+"dpi": 800.0,
+"size": [
+1120,
+1182
+]
+},
+"bolivie__bolivie20cent2z": {
+"country": "bolivie",
+"file": "bolivie20cent2z.tif",
+"dpi": 800.0,
+"size": [
+1120,
+1182
+]
+},
+"bolivie__bolivie50-1": {
+"country": "bolivie",
+"file": "bolivie50_1.tif",
+"dpi": 800.0,
+"size": [
+1120,
+1182
+]
+},
+"bolivie__bolivie50-1z": {
+"country": "bolivie",
+"file": "bolivie50_1z.tif",
+"dpi": 800.0,
+"size": [
+1120,
+1182
+]
+},
+"bolivie__bolivie50cent2": {
+"country": "bolivie",
+"file": "bolivie50cent2.tif",
+"dpi": 800.0,
+"size": [
+1120,
+1182
+]
+},
+"bolivie__bolivie50cent2z": {
+"country": "bolivie",
+"file": "bolivie50cent2z.tif",
+"dpi": 800.0,
+"size": [
+1120,
+1182
+]
+},
+"brazilie__10centavos": {
+"country": "brazilie",
+"file": "10centavos.tif",
+"dpi": 800.0,
+"size": [
+642,
+943
+]
+},
+"brazilie__10centavos-z": {
+"country": "brazilie",
+"file": "10centavos.z.tif",
+"dpi": 800.0,
+"size": [
+642,
+943
+]
+},
+"brazilie__1cruzeiro": {
+"country": "brazilie",
+"file": "1cruzeiro.tif",
+"dpi": 800.0,
+"size": [
+1120,
+1182
+]
+},
+"brazilie__1cruzeiro-z": {
+"country": "brazilie",
+"file": "1cruzeiro.z.tif",
+"dpi": 800.0,
+"size": [
+1120,
+1182
+]
+},
+"brazilie__20centavos": {
+"country": "brazilie",
+"file": "20centavos.tif",
+"dpi": 800.0,
+"size": [
+1120,
+1182
+]
+},
+"brazilie__20centavos-z": {
+"country": "brazilie",
+"file": "20centavos.z.tif",
+"dpi": 800.0,
+"size": [
+1045,
+968
+]
+},
+"brazilie__2cruzeiros": {
+"country": "brazilie",
+"file": "2cruzeiros.tif",
+"dpi": 800.0,
+"size": [
+1120,
+1182
+]
+},
+"brazilie__2cruzeiros-z": {
+"country": "brazilie",
+"file": "2cruzeiros.z.tif",
+"dpi": 800.0,
+"size": [
+1120,
+1182
+]
+},
+"brit-vych-afrika__1shilling1925": {
+"country": "brit.vých.Afrika",
+"file": "1shilling1925.tif",
+"dpi": 800.0,
+"size": [
+1120,
+1182
+]
+},
+"brit-vych-afrika__1shilling1925z": {
+"country": "brit.vých.Afrika",
+"file": "1shilling1925z.tif",
+"dpi": 800.0,
+"size": [
+1120,
+1182
+]
+},
+"brit-vych-afrika__brit-vych-afrika5cent1941-1": {
+"country": "brit.vých.Afrika",
+"file": "Brit.vých.afrika5cent1941-1..tif",
+"dpi": 800.0,
+"size": [
+1120,
+1182
+]
+},
+"brit-vych-afrika__brit-vych-afrika5cent1941-1-z": {
+"country": "brit.vých.Afrika",
+"file": "Brit.vých.afrika5cent1941-1.z.tif",
+"dpi": 800.0,
+"size": [
+1120,
+1182
+]
+},
+"brit-vych-afrika__brit-vych-afrika5cent1941-2": {
+"country": "brit.vých.Afrika",
+"file": "Brit.vých.afrika5cent1941-2..tif",
+"dpi": 800.0,
+"size": [
+1120,
+1182
+]
+},
+"brit-vych-afrika__brit-vych-afrika5cent1941-2-z": {
+"country": "brit.vých.Afrika",
+"file": "Brit.vých.afrika5cent1941-2.z.tif",
+"dpi": 800.0,
+"size": [
+1120,
+1182
+]
+},
+"brit-vych-afrika__brit-vych-afrika1cent1928": {
+"country": "brit.vých.Afrika",
+"file": "brit.vých.afrika1cent1928.tif",
+"dpi": 800.0,
+"size": [
+1120,
+1182
+]
+},
+"brit-vych-afrika__brit-vych-afrika1cent1928z": {
+"country": "brit.vých.Afrika",
+"file": "brit.vých.afrika1cent1928z.tif",
+"dpi": 800.0,
+"size": [
+1120,
+1182
+]
+},
+"cejlon__cejlon1cent": {
+"country": "cejlon",
+"file": "cejlon1cent.tif",
+"dpi": 800.0,
+"size": [
+1045,
+968
+]
+},
+"cejlon__cejlon1cent-z": {
+"country": "cejlon",
+"file": "cejlon1cent.z.tif",
+"dpi": 800.0,
+"size": [
+1045,
+968
+]
+},
+"cejlon__cejlon25cents": {
+"country": "cejlon",
+"file": "cejlon25cents.tif",
+"dpi": 800.0,
+"size": [
+1045,
+968
+]
+},
+"cejlon__cejlon25cents-z": {
+"country": "cejlon",
+"file": "cejlon25cents.z.tif",
+"dpi": 800.0,
+"size": [
+1045,
+968
+]
+},
+"cejlon__cejlon25centszluty": {
+"country": "cejlon",
+"file": "cejlon25centsžlutý.tif",
+"dpi": 800.0,
+"size": [
+1045,
+968
+]
+},
+"cejlon__cejlon25centszluty-z": {
+"country": "cejlon",
+"file": "cejlon25centsžlutý.z.tif",
+"dpi": 800.0,
+"size": [
+1045,
+968
+]
+},
+"cejlon__cejlon2cents-1": {
+"country": "cejlon",
+"file": "cejlon2cents.1.tif",
+"dpi": 800.0,
+"size": [
+1045,
+968
+]
+},
+"cejlon__cejlon2cents-1-z": {
+"country": "cejlon",
+"file": "cejlon2cents.1.z.tif",
+"dpi": 800.0,
+"size": [
+1045,
+968
+]
+},
+"cejlon__cejlon2cents-2": {
+"country": "cejlon",
+"file": "cejlon2cents.2.tif",
+"dpi": 800.0,
+"size": [
+1045,
+968
+]
+},
+"cejlon__cejlon2cents-2-z": {
+"country": "cejlon",
+"file": "cejlon2cents.2.z.tif",
+"dpi": 800.0,
+"size": [
+1045,
+968
+]
+},
+"cejlon__cejlon2centszluty": {
+"country": "cejlon",
+"file": "cejlon2centsžluty.tif",
+"dpi": 800.0,
+"size": [
+1045,
+968
+]
+},
+"cejlon__cejlon2centszluty-z": {
+"country": "cejlon",
+"file": "cejlon2centsžluty.z.tif",
+"dpi": 800.0,
+"size": [
+1045,
+968
+]
+},
+"dansko__10korun1939": {
+"country": "dansko",
+"file": "10korun1939.tif",
+"dpi": 800.0,
+"size": [
+1045,
+968
+]
+},
+"dansko__10korun1939z": {
+"country": "dansko",
+"file": "10korun1939z.tif",
+"dpi": 800.0,
+"size": [
+1045,
+968
+]
+},
+"dansko__1koruna1967": {
+"country": "dansko",
+"file": "1koruna1967.tif",
+"dpi": 800.0,
+"size": [
+1045,
+968
+]
+},
+"dansko__1koruna1967z": {
+"country": "dansko",
+"file": "1koruna1967z.tif",
+"dpi": 800.0,
+"size": [
+1045,
+968
+]
+},
+"egypt__10piastu-hlinik1967": {
+"country": "egypt",
+"file": "10piastu-hliník1967.tif",
+"dpi": 800.0,
+"size": [
+944,
+968
+]
+},
+"egypt__10piastu-hlinik1967z": {
+"country": "egypt",
+"file": "10piastu-hliník1967z.tif",
+"dpi": 800.0,
+"size": [
+944,
+968
+]
+},
+"egypt__10piastu-mosaz1958": {
+"country": "egypt",
+"file": "10piastu-mosaz1958.tif",
+"dpi": 800.0,
+"size": [
+944,
+968
+]
+},
+"egypt__10piastu-mosaz1958z": {
+"country": "egypt",
+"file": "10piastu-mosaz1958z.tif",
+"dpi": 800.0,
+"size": [
+944,
+968
+]
+},
+"egypt__1millieme1933tm-kov": {
+"country": "egypt",
+"file": "1millieme1933tm.kov.tif",
+"dpi": 800.0,
+"size": [
+1045,
+1031
+]
+},
+"egypt__1millieme1933tm-kov-z": {
+"country": "egypt",
+"file": "1millieme1933tm.kov.z.tif",
+"dpi": 800.0,
+"size": [
+1045,
+1031
+]
+},
+"egypt__2piastry-sestihran": {
+"country": "egypt",
+"file": "2piastry-šestihran.tif",
+"dpi": 800.0,
+"size": [
+919,
+968
+]
+},
+"egypt__2piastry-sestihran-z": {
+"country": "egypt",
+"file": "2piastry-šestihran.z.tif",
+"dpi": 800.0,
+"size": [
+919,
+968
+]
+},
+"egypt__2piastry": {
+"country": "egypt",
+"file": "2piastry.tif",
+"dpi": 800.0,
+"size": [
+919,
+968
+]
+},
+"egypt__2piastry-z": {
+"country": "egypt",
+"file": "2piastry.z.tif",
+"dpi": 800.0,
+"size": [
+919,
+968
+]
+},
+"egypt__5milliems-oranz-kov": {
+"country": "egypt",
+"file": "5milliems.oranž.kov.tif",
+"dpi": 800.0,
+"size": [
+919,
+968
+]
+},
+"egypt__5milliems-oranz-kov-z": {
+"country": "egypt",
+"file": "5milliems.oranž.kov.z.tif",
+"dpi": 800.0,
+"size": [
+919,
+968
+]
+},
+"egypt__5milliems1917sdirou": {
+"country": "egypt",
+"file": "5milliems1917sdirou.tif",
+"dpi": 800.0,
+"size": [
+1045,
+1031
+]
+},
+"egypt__5milliems1917sdirou-z": {
+"country": "egypt",
+"file": "5milliems1917sdirou.z.tif",
+"dpi": 800.0,
+"size": [
+1045,
+1031
+]
+},
+"egypt__5milliems1917sdirou2": {
+"country": "egypt",
+"file": "5milliems1917sdirou2.tif",
+"dpi": 800.0,
+"size": [
+1045,
+1031
+]
+},
+"egypt__5milliems1917sdirou2z": {
+"country": "egypt",
+"file": "5milliems1917sdirou2z.tif",
+"dpi": 800.0,
+"size": [
+919,
+968
+]
+},
+"ekvador__10centavos": {
+"country": "ekvador",
+"file": "10centavos.tif",
+"dpi": 800.0,
+"size": [
+919,
+968
+]
+},
+"ekvador__10centavos-z": {
+"country": "ekvador",
+"file": "10centavos.z.tif",
+"dpi": 800.0,
+"size": [
+919,
+968
+]
+},
+"ekvador__1sucre1928": {
+"country": "ekvador",
+"file": "1sucre1928.tif",
+"dpi": 800.0,
+"size": [
+919,
+968
+]
+},
+"ekvador__1sucre1928z": {
+"country": "ekvador",
+"file": "1sucre1928z.tif",
+"dpi": 800.0,
+"size": [
+919,
+968
+]
+},
+"ekvador__1sucre1937": {
+"country": "ekvador",
+"file": "1sucre1937.tif",
+"dpi": 800.0,
+"size": [
+919,
+968
+]
+},
+"ekvador__1sucre1937z": {
+"country": "ekvador",
+"file": "1sucre1937z.tif",
+"dpi": 800.0,
+"size": [
+919,
+968
+]
+},
+"ekvador__20centavos": {
+"country": "ekvador",
+"file": "20centavos.tif",
+"dpi": 800.0,
+"size": [
+919,
+968
+]
+},
+"ekvador__20centavos-z": {
+"country": "ekvador",
+"file": "20centavos.z.tif",
+"dpi": 800.0,
+"size": [
+919,
+968
+]
+},
+"finsko__10pennia": {
+"country": "finsko",
+"file": "10pennia.tif",
+"dpi": 800.0,
+"size": [
+919,
+968
+]
+},
+"finsko__10pennia-z": {
+"country": "finsko",
+"file": "10pennia.z.tif",
+"dpi": 800.0,
+"size": [
+919,
+968
+]
+},
+"finsko__10pennia2": {
+"country": "finsko",
+"file": "10pennia2.tif",
+"dpi": 800.0,
+"size": [
+919,
+968
+]
+},
+"finsko__10pennia2-z": {
+"country": "finsko",
+"file": "10pennia2.z.tif",
+"dpi": 800.0,
+"size": [
+919,
+968
+]
+},
+"finsko__1penni1969": {
+"country": "finsko",
+"file": "1penni1969.tif",
+"dpi": 800.0,
+"size": [
+919,
+968
+]
+},
+"finsko__1penni1969z": {
+"country": "finsko",
+"file": "1penni1969z.tif",
+"dpi": 800.0,
+"size": [
+919,
+968
+]
+},
+"finsko__1penni1973": {
+"country": "finsko",
+"file": "1penni1973.tif",
+"dpi": 800.0,
+"size": [
+919,
+968
+]
+},
+"finsko__1penni1973-z": {
+"country": "finsko",
+"file": "1penni1973.z.tif",
+"dpi": 800.0,
+"size": [
+919,
+968
+]
+},
+"finsko__5marka1954": {
+"country": "finsko",
+"file": "5marka1954.tif",
+"dpi": 800.0,
+"size": [
+919,
+968
+]
+},
+"finsko__5marka1954-z": {
+"country": "finsko",
+"file": "5marka1954.z.tif",
+"dpi": 800.0,
+"size": [
+919,
+968
+]
+},
+"guatemala__1-1-4quetzal": {
+"country": "guatemala",
+"file": "1.1,4quetzal.tif",
+"dpi": 800.0,
+"size": [
+919,
+968
+]
+},
+"guatemala__1-1-4quetzal-z": {
+"country": "guatemala",
+"file": "1.1,4quetzal.z.tif",
+"dpi": 800.0,
+"size": [
+919,
+968
+]
+},
+"guatemala__1centavo": {
+"country": "guatemala",
+"file": "1centavo.tif",
+"dpi": 800.0,
+"size": [
+919,
+968
+]
+},
+"guatemala__1centavo-z": {
+"country": "guatemala",
+"file": "1centavo.z.tif",
+"dpi": 800.0,
+"size": [
+919,
+968
+]
+},
+"guatemala__2centavos": {
+"country": "guatemala",
+"file": "2centavos.tif",
+"dpi": 800.0,
+"size": [
+919,
+968
+]
+},
+"guatemala__2centavos-z": {
+"country": "guatemala",
+"file": "2centavos.z.tif",
+"dpi": 800.0,
+"size": [
+919,
+968
+]
+},
+"habes__1santeem": {
+"country": "habeš",
+"file": "1santeem.tif",
+"dpi": 800.0,
+"size": [
+919,
+968
+]
+},
+"habes__1santeem-z": {
+"country": "habeš",
+"file": "1santeem.z.tif",
+"dpi": 800.0,
+"size": [
+919,
+968
+]
+},
+"habes__5santeem": {
+"country": "habeš",
+"file": "5santeem.tif",
+"dpi": 800.0,
+"size": [
+919,
+968
+]
+},
+"habes__5santeem-z": {
+"country": "habeš",
+"file": "5santeem.z.tif",
+"dpi": 800.0,
+"size": [
+919,
+968
+]
+},
+"habes__stribrny-santeem": {
+"country": "habeš",
+"file": "stříbrný santeem.tif",
+"dpi": 800.0,
+"size": [
+919,
+968
+]
+},
+"habes__stribrny-santeem-z": {
+"country": "habeš",
+"file": "stříbrný santeem.z.tif",
+"dpi": 800.0,
+"size": [
+919,
+968
+]
+},
+"pakistan__pakistan1-2anna": {
+"country": "pakistan",
+"file": "pakistan1,2anna.pdf",
+"dpi": 803.0,
+"size": [
+1171,
+1157
+]
+},
+"pakistan__pakistan1-2annaz": {
+"country": "pakistan",
+"file": "pakistan1,2annaz.pdf",
+"dpi": 803.0,
+"size": [
+1171,
+1157
+]
+},
+"pakistan__pakistan1anna1": {
+"country": "pakistan",
+"file": "pakistan1anna1.pdf",
+"dpi": 803.0,
+"size": [
+1171,
+1157
+]
+},
+"pakistan__pakistan1anna1z": {
+"country": "pakistan",
+"file": "pakistan1anna1z.pdf",
+"dpi": 803.0,
+"size": [
+1171,
+1157
+]
+},
+"pakistan__pakistan1anna2": {
+"country": "pakistan",
+"file": "pakistan1anna2.pdf",
+"dpi": 803.0,
+"size": [
+1171,
+1157
+]
+},
+"pakistan__pakistan1anna2z": {
+"country": "pakistan",
+"file": "pakistan1anna2z.pdf",
+"dpi": 803.0,
+"size": [
+1171,
+1157
+]
+},
+"pakistan__pakistan1anna3": {
+"country": "pakistan",
+"file": "pakistan1anna3.pdf",
+"dpi": 803.0,
+"size": [
+1171,
+1157
+]
+},
+"pakistan__pakistan1anna3z": {
+"country": "pakistan",
+"file": "pakistan1anna3z.pdf",
+"dpi": 803.0,
+"size": [
+1171,
+1157
+]
+},
+"pakistan__pakistan1anna4": {
+"country": "pakistan",
+"file": "pakistan1anna4.pdf",
+"dpi": 803.0,
+"size": [
+1171,
+1157
+]
+},
+"pakistan__pakistan1anna4z": {
+"country": "pakistan",
+"file": "pakistan1anna4z.pdf",
+"dpi": 803.0,
+"size": [
+1171,
+1157
+]
+},
+"pakistan__pakistan1pice": {
+"country": "pakistan",
+"file": "pakistan1pice.pdf",
+"dpi": 803.0,
+"size": [
+1171,
+1157
+]
+},
+"pakistan__pakistan1picez": {
+"country": "pakistan",
+"file": "pakistan1picez.pdf",
+"dpi": 803.0,
+"size": [
+1171,
+1157
+]
+},
+"pakistan__pakistan2annas1": {
+"country": "pakistan",
+"file": "pakistan2annas1.pdf",
+"dpi": 803.0,
+"size": [
+1171,
+1157
+]
+},
+"pakistan__pakistan2annas1z": {
+"country": "pakistan",
+"file": "pakistan2annas1z.pdf",
+"dpi": 803.0,
+"size": [
+1171,
+1157
+]
+},
+"pakistan__pakistan2annas2": {
+"country": "pakistan",
+"file": "pakistan2annas2.pdf",
+"dpi": 803.0,
+"size": [
+1171,
+1157
+]
+},
+"pakistan__pakistan2annas2z": {
+"country": "pakistan",
+"file": "pakistan2annas2z.pdf",
+"dpi": 803.0,
+"size": [
+1171,
+1157
+]
+},
+"pakistan__pakistan2annas3": {
+"country": "pakistan",
+"file": "pakistan2annas3.pdf",
+"dpi": 803.0,
+"size": [
+1171,
+1157
+]
+},
+"pakistan__pakistan2annas3z": {
+"country": "pakistan",
+"file": "pakistan2annas3z.pdf",
+"dpi": 803.0,
+"size": [
+1171,
+1157
+]
+},
+"panama__panama1balboa-1": {
+"country": "panama",
+"file": "panama1balboa-1.pdf",
+"dpi": 802.0,
+"size": [
+1359,
+1446
+]
+},
+"panama__panama1balboa-1z": {
+"country": "panama",
+"file": "panama1balboa-1z.pdf",
+"dpi": 802.0,
+"size": [
+1359,
+1446
+]
+},
+"panama__panama1balboa-2": {
+"country": "panama",
+"file": "panama1balboa-2.pdf",
+"dpi": 803.0,
+"size": [
+1360,
+1446
+]
+},
+"panama__panama1balboa-2z": {
+"country": "panama",
+"file": "panama1balboa-2z.pdf",
+"dpi": 802.0,
+"size": [
+1359,
+1446
+]
+},
+"panama__panama50ets-1": {
+"country": "panama",
+"file": "panama50ets-1.pdf",
+"dpi": 802.0,
+"size": [
+1359,
+1446
+]
+},
+"panama__panama50ets-1z": {
+"country": "panama",
+"file": "panama50ets-1z.pdf",
+"dpi": 802.0,
+"size": [
+1359,
+1446
+]
+},
+"panama__panama50ets-2": {
+"country": "panama",
+"file": "panama50ets-2.pdf",
+"dpi": 802.0,
+"size": [
+1359,
+1446
+]
+},
+"panama__panama50ets-2z": {
+"country": "panama",
+"file": "panama50ets-2z.pdf",
+"dpi": 803.0,
+"size": [
+1171,
+1157
+]
+}
+}

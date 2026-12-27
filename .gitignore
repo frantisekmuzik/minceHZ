@@ -1,0 +1,5 @@
+tools/coins/work/
+tools/borders/node_modules/
+tools/borders/hist.geojson
+__pycache__/
+*.pyc
