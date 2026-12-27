@@ -50,7 +50,10 @@ const svg=d3.select('#map'),wrap=$('mapwrap');
 const defs=svg.append('defs');
 defs.append('pattern').attr('id','hatch').attr('patternUnits','userSpaceOnUse').attr('width',6).attr('height',6).attr('patternTransform','rotate(45)')
   .call(p=>{p.append('rect').attr('width',6).attr('height',6).attr('fill','var(--prep)');p.append('rect').attr('width',2).attr('height',6).attr('fill','#ffffff38')});
-const gMap=svg.append('g'),gLab=svg.append('g');
+const gMap=svg.append('g'),gOce=svg.append('g'),gLab=svg.append('g');
+// názvy oceánů (zeměpisná délka, šířka)
+const OCEANS=[['Tichý oceán',-140,8],['Tichý oceán',165,12],['Atlantský oceán',-42,30],['Atlantský oceán',-17,-26],['Indický oceán',78,-24],['Severní ledový oceán',-150,79],['Jižní oceán',40,-58]];
+let oce=[];
 let feats=[],proj,path,curT=d3.zoomIdentity,selC=null,labels=[];
 const zoom=d3.zoom().scaleExtent([1,40]).on('zoom',e=>{curT=e.transform;gMap.attr('transform',curT);drawLabels();
   const k=curT.k;defs.select('#hatch').attr('width',6/k).attr('height',6/k).selectAll('rect').attr('height',6/k).filter((d,i)=>i===0).attr('width',6/k);defs.select('#hatch rect:nth-child(2)').attr('width',2/k)});
@@ -79,6 +82,7 @@ function drawMap(){
     .on('click',(e,f)=>{if(f.col)selectCountry(f.col)})
     .append('title').text(f=>f.properties.name+(f.col?'':' – bez mincí'));
   gMap.selectAll('path.c.a,path.c.p,path.c.sel').raise();
+  oce=OCEANS.map(([text,lon,lat])=>{const p=proj([lon,lat]);return{text,x:p[0],y:p[1]}});
   labels=feats.filter(f=>f.properties.name).map(f=>{const c=path.centroid(f.main),b=path.bounds(f.main);return{f,x:c[0],y:c[1],size:Math.max(b[1][0]-b[0][0],b[1][1]-b[0][1]),pri:f.col?2:0,text:f.col?(f.col.short||f.col.name):f.properties.name,area:d3.geoArea(f)}})
     .filter(l=>isFinite(l.x));
   // jeden popisek na položku sbírky: u více států (Brit. vých. Afrika) uprostřed celku, jinak u největšího území s daným kódem
@@ -97,6 +101,8 @@ function drawLabels(){
     const r={x0:x-wpx/2-3,x1:x+wpx/2+3,y0:y-fs*0.7,y1:y+fs*0.7};
     if(placed.some(q=>r.x0<q.x1&&r.x1>q.x0&&r.y0<q.y1&&r.y1>q.y0))continue;
     placed.push(r);out.push({...l,sx:x,sy:y})}
+  const oo=[];for(const o of oce){const [x,y]=curT.apply([o.x,o.y]),w=o.text.length*7.6;const r={x0:x-w/2,x1:x+w/2,y0:y-8,y1:y+8};if(placed.some(q=>r.x0<q.x1&&r.x1>q.x0&&r.y0<q.y1&&r.y1>q.y0))continue;oo.push({...o,sx:x,sy:y})}
+  gOce.selectAll('text').data(oo).join('text').attr('class','o').attr('x',d=>d.sx).attr('y',d=>d.sy).text(d=>d.text);
   gLab.selectAll('text').data(out,d=>d.text).join('text').attr('class',d=>d.f.col?d.f.col.status:'').attr('x',d=>d.sx).attr('y',d=>d.sy).text(d=>d.text);
 }
 function zoomTo(col){
